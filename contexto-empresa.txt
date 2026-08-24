@@ -1,0 +1,28 @@
+# Contexto de la Empresa y Lineamientos de Marca
+
+## 1. Identidad de la Marca
+- Nombre de la Empresa / Proyecto: [Nombre de tu marca]
+- Misión: [Misión principal]
+- Visión: [Visión a futuro]
+- Valores clave: [Innovación, cercanía, autoridad, etc.]
+
+## 2. Productos / Servicios y Propuesta de Valor
+- Oferta principal: [Describe qué vendes o qué servicio ofreces]
+- Beneficios clave: [Beneficios que obtiene el cliente]
+- Diferenciador competitivo: [¿Por qué te eligen a ti frente a la competencia?]
+
+## 3. Público Objetivo (Buyer Persona)
+- Perfil demográfico / profesional: [Edad, rol, industria]
+- Puntos de dolor (Pain points): [Problemas que resuelves]
+- Intereses y motivaciones: [Qué buscan aprender o conseguir]
+
+## 4. Tono de Voz y Branding
+- Tono de comunicación: [Profesional, disruptivo, amigable, educativo, etc.]
+- Palabras / Frases clave recomendadas: [Términos propios del nicho]
+- Restricciones: [Lo que NUNCA debe decir la marca]
+
+## 5. Canales y Enlaces
+- Sitio web: [URL]
+- Instagram: [@usuario]
+- TikTok: [@usuario]
+- LinkedIn: [Enlace a página o perfil]
